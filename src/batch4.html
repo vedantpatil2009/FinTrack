@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinTrack India</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eef3f8;
+    font-family:Segoe UI,Arial,sans-serif;
+    color:#333;
+    padding:40px 15px;
+}
+
+.container{
+    max-width:650px;
+    margin:auto;
+    background:#ffffff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+/* Header */
+
+.header{
+    background:linear-gradient(135deg,#0F172A,#2563EB,#06B6D4);
+    padding:50px 40px;
+    text-align:center;
+    color:#fff;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+    background:rgba(255,255,255,.18);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:34px;
+    margin-bottom:18px;
+}
+
+.header h1{
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.header p{
+    margin-top:10px;
+    font-size:16px;
+    opacity:.9;
+}
+
+/* Body */
+
+.content{
+    padding:45px;
+}
+
+.content h2{
+    color:#0F172A;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.content p{
+    color:#5B6475;
+    line-height:1.8;
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+/* Feature Cards */
+
+.features{
+    display:flex;
+    gap:15px;
+    margin:35px 0;
+}
+
+.card{
+    flex:1;
+    background:#F8FAFC;
+    border:1px solid #E2E8F0;
+    border-radius:12px;
+    padding:20px;
+    text-align:center;
+}
+
+.card h3{
+    color:#2563EB;
+    margin-bottom:8px;
+}
+
+.card p{
+    font-size:14px;
+    margin:0;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:linear-gradient(135deg,#2563EB,#06B6D4);
+    color:white !important;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    font-size:16px;
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+}
+
+.btn:hover{
+    opacity:.95;
+}
+
+/* Footer */
+
+.footer{
+    background:#F8FAFC;
+    border-top:1px solid #E5E7EB;
+    text-align:center;
+    padding:30px;
+}
+
+.footer h4{
+    color:#0F172A;
+    margin-bottom:10px;
+}
+
+.footer p{
+    color:#6B7280;
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.footer a{
+    color:#2563EB;
+    text-decoration:none;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    margin:0 10px;
+    font-size:14px;
+}
+
+@media(max-width:650px){
+
+.content{
+padding:30px;
+}
+
+.features{
+flex-direction:column;
+}
+
+.header{
+padding:35px 20px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<div class="logo">₹</div>
+
+<h1>FinTrack India</h1>
+
+<p>Smart Financial Solutions for Modern Businesses</p>
+
+</div>
+
+<div class="content">
+
+<h2>Hello {{CustomerName}},</h2>
+
+<p>
+Thank you for choosing <strong>FinTrack India</strong>.
+We're delighted to have you with us.
+Our mission is to simplify financial management through secure, intelligent, and reliable solutions designed for growing businesses.
+</p>
+
+<p>
+Your account has been successfully created and you can now access your personalized dashboard to manage your finances efficiently.
+</p>
+
+<div class="features">
+
+<div class="card">
+<h3>📊 Analytics</h3>
+<p>Real-time financial insights and reporting.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Secure</h3>
+<p>Enterprise-grade encryption for your data.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Fast</h3>
+<p>Quick access to all your financial records.</p>
+</div>
+
+</div>
+
+<center>
+
+<a href="https://fintrackindia.com" class="btn">
+Go to Dashboard →
+</a>
+
+</center>
+
+<p style="margin-top:35px;">
+If you have any questions, simply reply to this email or contact our support team.
+We're always happy to assist you.
+</p>
+
+<p style="margin-top:30px;">
+Warm Regards,<br><br>
+
+<b>Team FinTrack India</b><br>
+Empowering Smarter Financial Decisions
+</p>
+
+</div>
+
+<div class="footer">
+
+<h4>FinTrack India</h4>
+
+<p>
+Helping businesses manage finance with confidence.
+</p>
+
+<p>
+📧 support@fintrackindia.com
+</p>
+
+<p>
+🌐 www.fintrackindia.com
+</p>
+
+<div class="social">
+
+<a href="#">LinkedIn</a>
+
+<a href="#">Instagram</a>
+
+<a href="#">Facebook</a>
+
+<a href="#">X (Twitter)</a>
+
+</div>
+
+<p style="margin-top:20px;font-size:12px;">
+© 2026 FinTrack India. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
